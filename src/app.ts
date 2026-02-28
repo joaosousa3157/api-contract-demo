@@ -6,7 +6,7 @@ app.get('/users/:id', (req: Request, res: Response) => {
   res.status(200).json({
     id: 1,
     name: 'João Silva',
-    // email: 'joao@email.com'
+    email: 'joao@email.com'
   });
 });
 
